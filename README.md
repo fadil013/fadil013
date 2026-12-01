@@ -1,50 +1,22 @@
-<div align="center">
+# Muhammad Fadil Falak Awan
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0000,50:7f0000,100:dc2626&height=180&section=header&text=Muhammad%20Fadil%20Falak&fontSize=42&fontColor=ffffff&fontAlignY=38&fontAlign=50&desc=AI%20Engineer%20%7C%20LLMs%20%7C%20Agents%20%7C%20RAG%20%7C%20GenAI%20%7C%20Computer%20Vision&descAlignY=62&descColor=fca5a5&descSize=16&animation=fadeIn" width="100%" />
+**AI Engineer** building LLM apps, RAG pipelines, agents and computer vision systems.
+Open to remote and freelance work.
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mfadilfalakawan)&nbsp;[![Portfolio](https://img.shields.io/badge/PORTFOLIO-dc2626?style=for-the-badge&logo=vercel&logoColor=white)](https://fadil-awan.vercel.app)&nbsp;[![Gmail](https://img.shields.io/badge/EMAIL-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mfadilfalakawan@gmail.com)&nbsp;[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fadil013)
+[Portfolio](https://fadil-awan.vercel.app) · [LinkedIn](https://www.linkedin.com/in/fadil-awan-821bb9282) · [Email](mailto:mfadilfalakawan@gmail.com)
 
----
+## Projects
 
-## 🛠️ Tech Stack
+| Project | What it does |
+|---|---|
+| [ai-exam-proctor](https://github.com/fadil013/ai-exam-proctor) | Exam proctoring that runs detection in the browser, with a Go incident API |
+| [text-to-sql-clarify](https://github.com/fadil013/text-to-sql-clarify) | Text-to-SQL that asks instead of guessing, with SQL validation and evals |
+| [driver-monitoring-system](https://github.com/fadil013/driver-monitoring-system) | Real-time drowsiness, distraction and smoking detection |
+| [crowd-analytics-cv](https://github.com/fadil013/crowd-analytics-cv) | Pedestrian tracking, counting and heatmaps with YOLO11 |
 
-[![LangChain](https://img.shields.io/badge/LANGCHAIN-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)](https://langchain.com)&nbsp;[![LangGraph](https://img.shields.io/badge/LANGGRAPH-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)](https://langchain.com)&nbsp;[![LangSmith](https://img.shields.io/badge/LANGSMITH-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)](https://smith.langchain.com)&nbsp;[![CrewAI](https://img.shields.io/badge/CREWAI-d4322c?style=for-the-badge&logoColor=white)](https://crewai.com)&nbsp;[![AutoGen](https://img.shields.io/badge/AUTOGEN-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://microsoft.github.io/autogen)&nbsp;[![n8n](https://img.shields.io/badge/N8N-ea4b71?style=for-the-badge&logo=n8n&logoColor=white)](https://n8n.io)&nbsp;[![MCP](https://img.shields.io/badge/MCP-6B21A8?style=for-the-badge&logoColor=white)](https://modelcontextprotocol.io)&nbsp;[![Semantic Kernel](https://img.shields.io/badge/SEMANTIC%20KERNEL-512BD4?style=for-the-badge&logo=microsoft&logoColor=white)](https://github.com/microsoft/semantic-kernel)
+## Stack
 
-[![OpenAI](https://img.shields.io/badge/OPENAI-412991?style=for-the-badge&logo=openai&logoColor=white)](https://openai.com)&nbsp;[![Anthropic](https://img.shields.io/badge/ANTHROPIC-191919?style=for-the-badge&logoColor=white)](https://anthropic.com)&nbsp;[![Gemini](https://img.shields.io/badge/GEMINI-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://deepmind.google/gemini)&nbsp;[![Groq](https://img.shields.io/badge/GROQ-F55036?style=for-the-badge&logoColor=white)](https://groq.com)&nbsp;[![HuggingFace](https://img.shields.io/badge/HUGGINGFACE-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co)&nbsp;[![Ollama](https://img.shields.io/badge/OLLAMA-000000?style=for-the-badge&logoColor=white)](https://ollama.com)&nbsp;[![Mistral](https://img.shields.io/badge/MISTRAL-FF7000?style=for-the-badge&logoColor=white)](https://mistral.ai)
-
-[![Pinecone](https://img.shields.io/badge/PINECONE-000000?style=for-the-badge&logoColor=white)](https://pinecone.io)&nbsp;[![Chroma](https://img.shields.io/badge/CHROMA-FF6B35?style=for-the-badge&logoColor=white)](https://trychroma.com)&nbsp;[![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white)](https://faiss.ai)&nbsp;[![Qdrant](https://img.shields.io/badge/QDRANT-DC244C?style=for-the-badge&logoColor=white)](https://qdrant.tech)&nbsp;[![Weaviate](https://img.shields.io/badge/WEAVIATE-4CAF50?style=for-the-badge&logoColor=white)](https://weaviate.io)&nbsp;[![LlamaIndex](https://img.shields.io/badge/LLAMAINDEX-7B2FBE?style=for-the-badge&logoColor=white)](https://llamaindex.ai)
-
-[![YOLO](https://img.shields.io/badge/YOLO-00FFFF?style=for-the-badge&logo=yolo&logoColor=black)](https://ultralytics.com)&nbsp;[![OpenCV](https://img.shields.io/badge/OPENCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)](https://opencv.org)&nbsp;[![PyTorch](https://img.shields.io/badge/PYTORCH-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org)&nbsp;[![TensorFlow](https://img.shields.io/badge/TENSORFLOW-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](https://tensorflow.org)&nbsp;[![Scikit-Learn](https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org)&nbsp;[![Keras](https://img.shields.io/badge/KERAS-D00000?style=for-the-badge&logo=keras&logoColor=white)](https://keras.io)
-
-[![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)&nbsp;[![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://typescriptlang.org)&nbsp;[![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org)&nbsp;[![FastAPI](https://img.shields.io/badge/FASTAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)&nbsp;[![Next.js](https://img.shields.io/badge/NEXT.JS-000000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org)&nbsp;[![NestJS](https://img.shields.io/badge/NESTJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)](https://nestjs.com)
-
-[![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://postgresql.org)&nbsp;[![MongoDB](https://img.shields.io/badge/MONGODB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](https://mongodb.com)&nbsp;[![Redis](https://img.shields.io/badge/REDIS-FF4438?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io)&nbsp;[![Supabase](https://img.shields.io/badge/SUPABASE-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black)](https://supabase.com)&nbsp;[![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](#)&nbsp;[![Kafka](https://img.shields.io/badge/KAFKA-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)](https://kafka.apache.org)&nbsp;[![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-web-services&logoColor=white)](https://aws.amazon.com)&nbsp;[![Google Cloud](https://img.shields.io/badge/GOOGLE%20CLOUD-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)](https://cloud.google.com)&nbsp;[![Docker](https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://docker.com)&nbsp;[![GitHub Actions](https://img.shields.io/badge/GITHUB%20ACTIONS-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)](https://github.com/features/actions)&nbsp;[![Linux](https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://linux.org)&nbsp;[![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com)
-
----
-
-## 📊 GitHub Stats
-
-<img src="https://github-readme-stats.vercel.app/api?username=fadil013&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0000&title_color=ef4444&icon_color=ef4444&text_color=94a3b8" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fadil013&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0000&title_color=ef4444&text_color=94a3b8" height="170" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=fadil013&theme=tokyonight&hide_border=true&background=0a0000&stroke=dc2626&ring=dc2626&fire=ef4444&currStreakLabel=ef4444" width="600"/>
-
----
-
-## 🏆 GitHub Trophies
-
-<img src="https://github-profile-trophy.vercel.app/?username=fadil013&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7" width="100%"/>
-
----
-
-## 📈 Contribution Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=fadil013&bg_color=0a0000&color=ef4444&line=dc2626&point=ffffff&area=true&hide_border=true" width="100%"/>
-
----
-
-[![Profile Views](https://komarev.com/ghpvc/?username=fadil013&style=for-the-badge&color=dc2626&label=PROFILE+VIEWS)](https://github.com/fadil013)&nbsp;[![GitHub followers](https://img.shields.io/github/followers/fadil013?style=for-the-badge&logo=github&label=FOLLOWERS&color=181717)](https://github.com/fadil013?tab=followers)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:dc2626,50:7f0000,100:0a0000&height=120&section=footer&animation=fadeIn" width="100%" />
-
-</div>
+**AI:** LangGraph, LangChain, MCP, RAG, Pinecone, FAISS, LLM evals
+**ML and vision:** PyTorch, scikit-learn, YOLOv8, RT-DETR, ONNX Runtime
+**Backend:** Python, Go, TypeScript, FastAPI, Next.js, PostgreSQL, Redis
+**Infra:** Docker, Kubernetes, AWS, Terraform, CI/CD
